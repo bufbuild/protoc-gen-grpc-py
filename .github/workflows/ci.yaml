@@ -35,7 +35,7 @@ jobs:
       - name: Install uv with Python ${{ matrix.python-version }}
         uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: "0.13.13"
+          version: "0.14.0"
           python-version: ${{ matrix.python-version }}
 
       - run: uv sync --locked
@@ -49,7 +49,7 @@ jobs:
 
       - uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
         with:
-          version: "0.13.13"
+          version: "0.14.0"
           python-version: "3.11"
 
       - run: uv sync --locked
