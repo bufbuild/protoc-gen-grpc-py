@@ -41,22 +41,22 @@ dev = [
   "example",
 
   "buf-bin==1.76.0",
-  "grpcio==1.86.0",
+  "grpcio==1.86.1",
   "license-header==0.0.1",
   "poethepoet==0.49.0",
   "protoc-gen-py==0.7.0",
   "pytest==9.2.0",
   "pytest-asyncio==1.5.0",
-  "ruff==0.17.6",
-  "tombi==1.11.4",
-  "ty==1.2.0",
-  "types-grpcio==1.85.0.20261122",
+  "ruff==0.17.8",
+  "tombi==1.12.1",
+  "ty==1.5.0",
+  "types-grpcio==1.86.1.20261217",
 ]
 
-docs = ["mkdocstrings-python==2.0.11", "zensical==0.1.5"]
+docs = ["mkdocstrings-python==2.0.11", "zensical==0.1.7"]
 
 [build-system]
-requires = ["uv_build>=0.13,<0.14"]
+requires = ["uv_build>=0.14,<0.15"]
 build-backend = "uv_build"
 
 [tool.licenseheader]
