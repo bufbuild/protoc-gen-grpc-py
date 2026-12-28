@@ -48,12 +48,12 @@ dev = [
   "pytest==9.2.0",
   "pytest-asyncio==1.5.0",
   "ruff==0.17.8",
-  "tombi==1.12.1",
+  "tombi==1.12.9",
   "ty==1.5.0",
-  "types-grpcio==1.86.1.20261217",
+  "types-grpcio==1.86.1.20261226",
 ]
 
-docs = ["mkdocstrings-python==2.0.11", "zensical==0.1.7"]
+docs = ["mkdocstrings-python==2.0.12", "zensical==0.1.8"]
 
 [build-system]
 requires = ["uv_build>=0.14,<0.15"]
